@@ -55,19 +55,19 @@ export default function TextForm(props) {
         </textarea>
       </div>
 
-      <button className="btn btn-primary mx-1" onClick={handleUpclick}>
+      <button className="btn btn-primary mx-1 mb-2" onClick={handleUpclick}>
         Convert to Uppercase
       </button>
-      <button className="btn btn-primary mx-1" onClick={handlelowclick}>
+      <button className="btn btn-primary mx-1 mb-2" onClick={handlelowclick}>
         Convert to Lowercase
       </button>
-      <button className="btn btn-primary mx-1" onClick={copytxt}>
+      <button className="btn btn-primary mx-1 mb-2" onClick={copytxt}>
         copy txt
       </button>
-      <button className="btn btn-primary mx-1" onClick={Clearit}>
+      <button className="btn btn-primary mx-1 mb-2" onClick={Clearit}>
         Clear Text
       </button>
-      <button className="btn btn-primary mx-1" onClick={handleextraspaces}>
+      <button className="btn btn-primary mx-1 mb-2" onClick={handleextraspaces}>
         Remove Extra Spaces
       </button>
     </div>
